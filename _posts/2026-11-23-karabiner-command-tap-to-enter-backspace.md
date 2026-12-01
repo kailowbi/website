@@ -16,7 +16,7 @@ EnterとBackspaceを親指で押すようにしてから、文字を打ってい
 
 Karabiner-Elementsが入っていれば、下のリンクから読み込める。
 
-**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url=https%3A%2F%2Fbeanz.click%2Fassets%2Ffiles%2Fkarabiner-command-tap-to-enter-backspace%2Fseiha-thumb-keys.json)**
+**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url={{ "/assets/files/karabiner-command-tap-to-enter-backspace/seiha-thumb-keys.json" | absolute_url | url_encode }})**
 
 1. リンクを押すとKarabiner-Elementsが開き、読み込むか聞かれるので「Import」を押す
 2. 「Complex Modifications」の画面で、使いたいルールの「Enable」を押す
@@ -67,4 +67,6 @@ Karabiner-Elementsが入っていれば、下のリンクから読み込める�
 
 ## 次は
 
-次の設定編では、`control`を押しながら`i` / `j` / `k` / `l`で矢印にするcontrolレイヤーの設定を書く。
+次の設定編では、`control`を押しながら`i` / `j` / `k` / `l`で矢印にするcontrolレイヤーの設定を書いている。
+
+- [controlを押しながらIJKLで矢印にするKarabiner設定]({% post_url 2026-12-01-karabiner-control-layer-arrow-keys %})

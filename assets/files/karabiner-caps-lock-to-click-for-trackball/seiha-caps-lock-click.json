@@ -1,0 +1,28 @@
+{
+  "title": "seiha式キーバインド：Caps Lock で左クリック",
+  "rules": [
+    {
+      "description": "Caps Lock → 左クリック（押している間はボタンを押したまま。押したままカーソルを動かすとドラッグ。shift / option / command と組み合わせられる）",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "caps_lock",
+            "modifiers": {
+              "optional": [
+                "shift",
+                "option",
+                "command"
+              ]
+            }
+          },
+          "to": [
+            {
+              "pointing_button": "button1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
