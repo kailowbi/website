@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beanz.click/sitemap.xml
