@@ -137,4 +137,4 @@ controlレイヤーは全アプリで効くので、もともと`control`に割�
 - [controlを押しながらIJKLで矢印にするKarabiner設定]({% post_url 2026-12-01-karabiner-control-layer-arrow-keys %})
 - [右commandを押しながら音量・ウィンドウ配置を操作するKarabiner設定]({% post_url 2026-12-01-karabiner-right-command-layer-volume-window %})
 
-自分はさらに「英数」「かな」と`command`の位置を入れ替えて、`command`を親指のすぐ横に持ってきている。Windowsでも同じ物理キーに同じ操作が来るようにAutoHotkeyで揃えている。どちらもそれぞれ別の話なので、また別の記事で。
+自分はさらに「英数」「かな」と`command`の位置を入れ替えて、`command`を親指のすぐ横に持ってきている（[入れ替えの記事]({% post_url 2026-12-01-swap-eisuu-kana-and-command-on-mac %})）。Windowsでも同じ物理キーに同じ操作が来るようにAutoHotkeyで揃えている。こちらはまた別の記事で。
