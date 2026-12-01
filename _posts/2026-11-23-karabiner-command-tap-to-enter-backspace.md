@@ -67,4 +67,6 @@ Karabiner-Elementsが入っていれば、下のリンクから読み込める�
 
 ## 次は
 
-次の設定編では、`control`を押しながら`i` / `j` / `k` / `l`で矢印にするcontrolレイヤーの設定を書く。
+次の設定編では、`control`を押しながら`i` / `j` / `k` / `l`で矢印にするcontrolレイヤーの設定を書いている。
+
+- [controlを押しながらIJKLで矢印にするKarabiner設定]({% post_url 2026-12-01-karabiner-control-layer-arrow-keys %})
