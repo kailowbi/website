@@ -121,4 +121,6 @@ Karabinerの中で`control` + `y`から送った`control` + `k`は、もう一�
 
 ## 次は
 
-次の設定編では、右`command`を押しながら音量や明るさ、ウィンドウの配置を操作する右commandレイヤーの設定を書く。
+次の設定編では、右`command`を押しながら音量や明るさ、ウィンドウの配置を操作する右commandレイヤーの設定を書いている。
+
+- [右commandを押しながら音量・ウィンドウ配置を操作するKarabiner設定]({% post_url 2026-12-01-karabiner-right-command-layer-volume-window %})
