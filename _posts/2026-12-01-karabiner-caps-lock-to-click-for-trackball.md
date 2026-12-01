@@ -14,7 +14,7 @@ tags: [keyboard]
 
 Karabiner-Elementsが入っていれば、下のリンクから読み込める。
 
-**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url=https%3A%2F%2Fbeanz.click%2Fassets%2Ffiles%2Fkarabiner-caps-lock-to-click-for-trackball%2Fseiha-caps-lock-click.json)**
+**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url={{ "/assets/files/karabiner-caps-lock-to-click-for-trackball/seiha-caps-lock-click.json" | absolute_url | url_encode }})**
 
 1. リンクを押すとKarabiner-Elementsが開き、読み込むか聞かれるので「Import」を押す
 2. 「Complex Modifications」の画面で、ルールの「Enable」を押す

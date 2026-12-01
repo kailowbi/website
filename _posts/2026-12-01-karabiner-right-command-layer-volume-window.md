@@ -28,7 +28,7 @@ macOS標準のショートカット（コピーや保存）は、全部左`comma
 
 Karabiner-Elementsが入っていれば、下のリンクから読み込める。音量・明るさ・再生 / 一時停止・ウィンドウ配置の4つのルールに分けてある。
 
-**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url=https%3A%2F%2Fbeanz.click%2Fassets%2Ffiles%2Fkarabiner-right-command-layer-volume-window%2Fseiha-right-command-layer.json)**
+**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url={{ "/assets/files/karabiner-right-command-layer-volume-window/seiha-right-command-layer.json" | absolute_url | url_encode }})**
 
 1. リンクを押すとKarabiner-Elementsが開き、読み込むか聞かれるので「Import」を押す
 2. 「Complex Modifications」の画面で、使いたいルールの「Enable」を押す

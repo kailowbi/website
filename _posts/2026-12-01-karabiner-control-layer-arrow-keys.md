@@ -24,7 +24,7 @@ controlレイヤーには、アプリの中での操作と、文字入力まわ�
 
 Karabiner-Elementsが入っていれば、下のリンクから読み込める。
 
-**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url=https%3A%2F%2Fbeanz.click%2Fassets%2Ffiles%2Fkarabiner-control-layer-arrow-keys%2Fseiha-control-layer.json)**
+**[Karabiner-Elementsに読み込む](karabiner://karabiner/assets/complex_modifications/import?url={{ "/assets/files/karabiner-control-layer-arrow-keys/seiha-control-layer.json" | absolute_url | url_encode }})**
 
 1. リンクを押すとKarabiner-Elementsが開き、読み込むか聞かれるので「Import」を押す
 2. 「Complex Modifications」の画面で、使いたいルールの「Enable」を押す
