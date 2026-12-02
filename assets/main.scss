@@ -856,3 +856,41 @@ $code-font: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", mo
     white-space: normal;
   }
 }
+
+// 記事の先頭の画像（front matter の image）
+.post-eyecatch {
+  margin: 0 0 $spacing-unit;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+}
+
+// 記事一覧のサムネイル。OGP と同じ 1.91:1 の横長で、タイトルの左に置く
+.post-item-link.has-thumb {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.post-item-thumb {
+  flex: 0 0 auto;
+  width: 160px;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid $grey-color-light;
+
+  @include media-query($on-palm) {
+    width: 104px;
+  }
+}
+
+.post-item-body {
+  display: block;
+  min-width: 0;
+}

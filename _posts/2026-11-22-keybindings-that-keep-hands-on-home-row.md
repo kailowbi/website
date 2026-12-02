@@ -2,6 +2,8 @@
 title: "手をホームポジションから離さない「seiha式キーバインド」の考え方"
 description: "矢印キー・Enter・Backspace をホームポジションのまま押せるようにする「seiha式キーバインド」の考え方。command の単押しとレイヤーの分け方を図で説明する。"
 tags: [keyboard]
+image: /assets/images/keybindings-that-keep-hands-on-home-row/2-control-layer.png
+image_alt: controlレイヤーの図。IJKLが矢印、Pと;がPageUpとPageDown、AとEが行頭と行末、左commandがEsc
 ---
 
 キーボードの矢印キーもEnterもBackspaceも、ホームポジションからちょっと遠い。カーソルを1文字戻すたびに右手が右下へ旅に出て、戻ってきたら指の位置がずれている。

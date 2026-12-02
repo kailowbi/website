@@ -16,6 +16,13 @@ layout: default
     {%- include post-tags.html -%}
   </header>
 
+  {%- comment -%} front matter の image を記事の先頭に大きく出す（同じ画像が jekyll-seo-tag で og:image にもなる） {%- endcomment -%}
+  {%- if page.image -%}
+  <figure class="post-eyecatch">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="630">
+  </figure>
+  {%- endif -%}
+
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
