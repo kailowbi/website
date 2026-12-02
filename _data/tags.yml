@@ -1,11 +1,18 @@
 # タグの定義。記事の front matter の tags には id を書く。
 # 並び順がタグ一覧ページ(/tags/)の表示順になる。
+# icon と tint は、画像(image)の無い記事の一覧でサムネイルの代わりに出すタイルの絵文字と背景色。
 - id: keyboard
+  icon: "⌨️"
+  tint: "#eef2f7"
   name: キーボード
   description: キーバインド、Karabiner-Elements、OS のショートカット。手をホームポジションから離さずに操作するための設定です。
 - id: mac-automation
+  icon: "⚙️"
+  tint: "#eef4ee"
   name: Mac の自動化
   description: AppleScript と Karabiner-Elements で、よく使う操作を 1 キーで呼び出せるようにしています。
 - id: ai
+  icon: "🤖"
+  tint: "#f3eff7"
   name: AI・Claude Code
   description: Claude Code に開発や動作確認を任せてみた記録と、AI を使って作ったものです。

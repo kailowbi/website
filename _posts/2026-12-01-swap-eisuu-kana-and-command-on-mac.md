@@ -2,6 +2,7 @@
 title: "Macの「英数」「かな」とcommandを入れ替えて、親指でcommandを押す【seiha式キーバインド】"
 description: "JIS 配列の Mac で、スペースの横にある「英数」「かな」と command を Karabiner-Elements の Simple Modifications で入れ替える。親指キーの設定との関係と、キートップまで物理的に入れ替えた話。"
 tags: [keyboard]
+emoji: "🔄"
 ---
 
 JIS配列のMacは、スペースのすぐ左が「英数」、すぐ右が「かな」で、`command`はその外側にある。コピーも保存もタブの切り替えも`command`なのに、一日中押すキーのほうが親指から遠い。
