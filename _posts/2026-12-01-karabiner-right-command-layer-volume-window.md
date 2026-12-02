@@ -2,6 +2,7 @@
 title: "右commandを押しながら音量・ウィンドウ配置を操作するKarabiner設定【seiha式キーバインド 設定編3】"
 description: "右 command + I / K で音量、S / F でウィンドウを左右半分に配置、J / L / O で YouTube を操作する Karabiner-Elements の設定。ウィンドウ配置で hyper キーを挟んでいる理由と、ワンクリックで読み込める JSON を載せている。"
 tags: [keyboard]
+emoji: "🔊"
 ---
 
 右`command`を押しているあいだは、音量や明るさ、ウィンドウの配置のような、Mac全体に効く操作になる。音量を変えるのにキーボードの一番上の段まで指を伸ばしたり、ウィンドウを半分にするのにマウスで端までドラッグしたりしなくていい。

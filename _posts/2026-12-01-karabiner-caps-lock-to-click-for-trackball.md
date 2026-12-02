@@ -2,6 +2,7 @@
 title: "Caps Lockを左クリックにして、トラックボールでのドラッグを楽にするKarabiner設定【seiha式キーバインド】"
 description: "Karabiner-Elements で Caps Lock を左クリックにする。押している間はボタンを押したままになるので、左手で Caps Lock を押さえて右手でトラックボールを転がせばドラッグできる。ワンクリックで読み込める JSON 付き。"
 tags: [keyboard]
+emoji: "🖱️"
 ---
 
 トラックボールの[Nape Pro](https://www.gizmodo.jp/article/amazon-keychron-napepro/)を使っている。キーボードのスペースキーの手前に置いて、ホームポジションのまま親指でカーソルを動かせるトラックボールで、[「seiha式キーバインド」]({% post_url 2026-11-22-keybindings-that-keep-hands-on-home-row %})の「ホームポジションから手を離さない」とも相性がいい。

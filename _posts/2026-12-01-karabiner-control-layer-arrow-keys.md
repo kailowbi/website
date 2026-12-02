@@ -2,6 +2,7 @@
 title: "controlを押しながらIJKLで矢印にするKarabiner設定【seiha式キーバインド 設定編2】"
 description: "control + I / J / K / L で矢印、P / ; で PageUp / PageDown、U / O で英数 / かな、左 command で Esc にする Karabiner-Elements の設定。ワンクリックで読み込める JSON と、各設定の意味を書く。"
 tags: [keyboard]
+emoji: "🕹️"
 ---
 
 `control`を押しているあいだ、右手の`i` / `j` / `k` / `l`が矢印になる。カーソルを1文字動かすたびに右手を右下の矢印キーまで持っていく必要がなくなって、文字を打つ手がホームポジションから動かない。

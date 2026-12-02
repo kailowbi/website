@@ -2,6 +2,7 @@
 title: "commandの単押しでEnterとBackspaceを打つKarabiner設定【seiha式キーバインド 設定編1】"
 description: "左 command の単押しで Enter、右 command の単押しで Backspace にする Karabiner-Elements の設定。ワンクリックで読み込める JSON と、to_if_alone まわりの設定の意味、使ってみて困った点を書く。"
 tags: [keyboard]
+emoji: "👍"
 ---
 
 EnterとBackspaceを親指で押すようにしてから、文字を打っている間に手がほとんど動かなくなった。Backspaceのたびに右手を上に伸ばして、戻ってきたら指の位置を探し直す、ということがない。ここ数年、ずっとこの設定で使っている。
