@@ -1,7 +1,9 @@
 title: seihasync
 lang: ja
 locale: ja_JP
-description: seihasync の個人サイト。技術メモや日々の記録を書いています。
+description: 面倒くさがりの作業環境づくり。キーボード、自動化、AI まわりのことを書いています。
+# ヘッダーのサイト名の横（スマホでは下）に出すキャッチコピー
+tagline: 面倒くさがりの作業環境づくり。
 theme: minima
 
 primary_color: "#8f3a3a"

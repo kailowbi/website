@@ -3,7 +3,12 @@
   <div class="wrapper">
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
-    <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    <div class="site-brand">
+      <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+      {%- if site.tagline %}
+      <span class="site-tagline">{{ site.tagline | escape }}</span>
+      {%- endif %}
+    </div>
 
     {%- comment -%}
       minima のハンバーガーメニューは使わず、項目が少ないのでスマホでも常にリンクを並べて出す

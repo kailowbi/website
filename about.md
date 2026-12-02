@@ -21,9 +21,12 @@ seihasync
 - 記事で紹介しているスクリプトや設定は、各記事からダウンロードできます
 - そのほかのコードやツールは [GitHub](https://github.com/kailowbi) に置いています
 
-## 連絡・更新の追い方
+## どこに何があるか
 
-- 連絡: [GitHub (@kailowbi)](https://github.com/kailowbi)
-- 更新のお知らせ: [X (@seihasync)](https://x.com/seihasync)
-- RSS: [/feed.xml](/feed.xml)
-- 長文の考えや振り返り: [note](https://note.com/kailowbi)
+| 場所 | 置いているもの |
+|---|---|
+| [このサイト（Blog）](/blog/) | キーボード、自動化、AI まわりの記事 |
+| [GitHub (@kailowbi)](https://github.com/kailowbi) | 作ったもの。コードやツール。連絡もこちらへ |
+| [note](https://note.com/kailowbi) | 長文の考えや振り返り |
+| [X (@seihasync)](https://x.com/seihasync) | 更新のお知らせと、記事や作ったものへの案内 |
+| [RSS](/feed.xml) | このサイトの更新 |
