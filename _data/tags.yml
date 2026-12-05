@@ -16,3 +16,8 @@
   tint: "#f3eff7"
   name: AI・Claude Code
   description: Claude Code に開発や動作確認を任せてみた記録と、AI を使って作ったものです。
+- id: backup
+  icon: "💾"
+  tint: "#f7f1ec"
+  name: バックアップ・移行
+  description: 機種変更や乗り換えの前に、写真やデータを失わずに移すためにやったことです。
